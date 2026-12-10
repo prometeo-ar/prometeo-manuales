@@ -2,7 +2,7 @@
 
 Instructivos para usar el sistema.
 
-**Web:** https://prometeo-ar.github.io/prometeo-manuales/
+**Web:** https://manuales.prometeo.com.ar
 
 ## Punto de venta (caja)
 
