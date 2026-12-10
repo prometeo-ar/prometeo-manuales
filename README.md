@@ -26,6 +26,7 @@ Instructivos para usar el sistema.
 | Manual | Para qué sirve |
 |---|---|
 | [Control de vencimientos](stock/vencimientos.pdf) | Cargar la fecha de vencimiento al comprar y revisar la góndola |
+| [Traslados entre sucursales](stock/traslados.pdf) | Mandar mercadería a otra sucursal y recibirla, con o sin diferencias |
 
 ---
 
