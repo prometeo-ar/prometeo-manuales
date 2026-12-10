@@ -9,6 +9,13 @@ Instructivos para usar el sistema.
 | Manual | Para qué sirve |
 |---|---|
 | [Cómo hacer un reembolso](pos/reembolso.pdf) | Devolverle el dinero a un cliente (nota de crédito) desde la venta original |
+| [Promociones en la caja](promociones/promociones-en-caja.pdf) | Cómo se aplican solas las promociones al cobrar |
+
+## Promociones
+
+| Manual | Para qué sirve |
+|---|---|
+| [Cómo crear una promoción](promociones/crear-promocion.pdf) | Cargar un combo u oferta: productos, precio, sucursales y fechas |
 
 ---
 
