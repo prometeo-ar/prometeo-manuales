@@ -28,16 +28,11 @@ Instructivos para usar el sistema.
 |---|---|
 | [Cómo crear una promoción](promociones/crear-promocion.pdf) | Cargar un combo u oferta: productos, precio, sucursales y fechas |
 
-## Productos
+## Inventario
 
 | Manual | Para qué sirve |
 |---|---|
 | [Cómo crear un producto](productos/crear-producto.pdf) | Dar de alta un producto: nombre, precio, costo, categoría, código de barras y foto |
-
-## Stock
-
-| Manual | Para qué sirve |
-|---|---|
 | [Control de vencimientos](stock/vencimientos.pdf) | Cargar la fecha de vencimiento al comprar y revisar la góndola |
 | [Traslados entre sucursales](stock/traslados.pdf) | Mandar mercadería a otra sucursal y recibirla, con o sin diferencias |
 | [Cómo usar el Escáner](stock/escaner.pdf) | Desde el celular: ver precio y stock escaneando, corregir stock, sacar foto o crear el producto |
