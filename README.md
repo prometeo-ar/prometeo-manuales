@@ -8,6 +8,10 @@ Instructivos para usar el sistema.
 
 | Manual | Para qué sirve |
 |---|---|
+| [Cómo abrir la caja](pos/abrir-caja.pdf) | Empezar el turno: contar el efectivo inicial y abrir la caja |
+| [Cómo vender en la caja](pos/vender.pdf) | Cargar productos, cobrar y dar el vuelto |
+| [Cómo ingresar o retirar efectivo](pos/ingresar-retirar-efectivo.pdf) | Registrar plata que entra o sale del cajón sin ser una venta |
+| [Cómo cerrar la caja](pos/cerrar-caja.pdf) | Contar el efectivo, sacar el reporte de la sesión y cerrar el turno |
 | [Cómo hacer un reembolso](pos/reembolso.pdf) | Devolverle el dinero a un cliente (nota de crédito) desde la venta original |
 | [Promociones en la caja](promociones/promociones-en-caja.pdf) | Cómo se aplican solas las promociones al cobrar |
 
