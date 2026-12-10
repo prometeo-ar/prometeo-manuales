@@ -20,6 +20,7 @@ Instructivos para usar el sistema.
 | Manual | Para qué sirve |
 |---|---|
 | [Cómo facturar desde la caja](facturacion/facturar.pdf) | Datos del cliente para factura A o B, y facturar una venta ya cobrada |
+| [Cómo hacer una nota de crédito](facturacion/nota-de-credito.pdf) | Anular una factura mal hecha desde Facturación |
 
 ## Promociones
 
