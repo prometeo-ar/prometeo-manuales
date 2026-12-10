@@ -17,6 +17,12 @@ Instructivos para usar el sistema.
 |---|---|
 | [Cómo crear una promoción](promociones/crear-promocion.pdf) | Cargar un combo u oferta: productos, precio, sucursales y fechas |
 
+## Stock
+
+| Manual | Para qué sirve |
+|---|---|
+| [Control de vencimientos](stock/vencimientos.pdf) | Cargar la fecha de vencimiento al comprar y revisar la góndola |
+
 ---
 
 **Agregar un manual:**
