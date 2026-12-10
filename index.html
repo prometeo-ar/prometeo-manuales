@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manuales Prometeo ERP</title>
+<style>
+  :root { --acento: #ea580c; --fondo: #f8fafc; --texto: #1e293b; --suave: #64748b; --borde: #e2e8f0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--fondo); color: var(--texto); }
+  header { background: var(--acento); color: #fff; padding: 28px 20px; text-align: center; }
+  header h1 { margin: 0; font-size: 1.7rem; }
+  header p { margin: 6px 0 0; opacity: .9; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 40px; }
+  #buscar { width: 100%; padding: 14px 16px; font-size: 1.05rem; border: 1px solid var(--borde); border-radius: 10px; margin-bottom: 8px; }
+  #buscar:focus { outline: 2px solid var(--acento); border-color: transparent; }
+  h2 { font-size: 1rem; text-transform: uppercase; letter-spacing: .05em; color: var(--suave); margin: 26px 0 10px; }
+  a.manual { display: flex; align-items: center; gap: 14px; background: #fff; border: 1px solid var(--borde); border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; text-decoration: none; color: inherit; transition: border-color .15s, box-shadow .15s; }
+  a.manual:hover { border-color: var(--acento); box-shadow: 0 2px 10px rgba(234, 88, 12, .15); }
+  .icono { flex: none; width: 42px; height: 42px; border-radius: 10px; background: #fff7ed; color: var(--acento); display: grid; place-items: center; font-weight: 700; font-size: .8rem; }
+  .titulo { font-weight: 600; font-size: 1.05rem; }
+  .desc { color: var(--suave); font-size: .92rem; margin-top: 2px; }
+  #vacio { display: none; color: var(--suave); text-align: center; margin-top: 30px; }
+  footer { text-align: center; color: var(--suave); font-size: .85rem; padding-bottom: 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Manuales Prometeo ERP</h1>
+  <p>Tocá un manual para abrirlo</p>
+</header>
+<main>
+  <input id="buscar" type="search" placeholder="Buscar manual…" autocomplete="off">
+  <div id="lista"></div>
+  <p id="vacio">No hay manuales con ese nombre.</p>
+</main>
+<footer>Prometeo ERP</footer>
+
+<script>
+  // Para agregar un manual: subí el PDF a la carpeta del área y agregá una línea acá.
+  const MANUALES = [
+    { area: "Punto de venta (caja)", titulo: "Cómo hacer un reembolso", desc: "Devolverle el dinero a un cliente desde la venta original", pdf: "pos/reembolso.pdf" },
+  ];
+
+  const lista = document.getElementById("lista");
+  const vacio = document.getElementById("vacio");
+
+  function mostrar(filtro) {
+    const texto = filtro.trim().toLowerCase();
+    const visibles = MANUALES.filter((m) => (m.titulo + " " + m.desc + " " + m.area).toLowerCase().includes(texto));
+    lista.innerHTML = "";
+    const areas = [...new Set(visibles.map((m) => m.area))];
+    for (const area of areas) {
+      const h2 = document.createElement("h2");
+      h2.textContent = area;
+      lista.append(h2);
+      for (const m of visibles.filter((x) => x.area === area)) {
+        const a = document.createElement("a");
+        a.className = "manual";
+        a.href = m.pdf;
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.innerHTML = '<span class="icono">PDF</span><span><div class="titulo"></div><div class="desc"></div></span>';
+        a.querySelector(".titulo").textContent = m.titulo;
+        a.querySelector(".desc").textContent = m.desc;
+        lista.append(a);
+      }
+    }
+    vacio.style.display = visibles.length ? "none" : "block";
+  }
+
+  document.getElementById("buscar").addEventListener("input", (e) => mostrar(e.target.value));
+  mostrar("");
+</script>
+</body>
+</html>

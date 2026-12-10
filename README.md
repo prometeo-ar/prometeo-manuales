@@ -1,6 +1,8 @@
 # Manuales Prometeo ERP
 
-Instructivos para usar el sistema. Tocá el nombre del manual para abrir el PDF.
+Instructivos para usar el sistema.
+
+**Web:** https://prometeo-ar.github.io/prometeo-manuales/
 
 ## Punto de venta (caja)
 
@@ -10,4 +12,7 @@ Instructivos para usar el sistema. Tocá el nombre del manual para abrir el PDF.
 
 ---
 
-**Agregar un manual:** subí el PDF a la carpeta del área (`pos/`, `finanzas/`, `stock/`…) con un nombre corto en minúsculas y sin espacios (`cierre-de-caja.pdf`), y agregá una fila en la tabla de arriba.
+**Agregar un manual:**
+1. Subí el PDF a la carpeta del área (`pos/`, `finanzas/`, `stock/`…) con un nombre corto en minúsculas y sin espacios (`cierre-de-caja.pdf`).
+2. Agregá una línea en la lista `MANUALES` de `index.html` (la web).
+3. Agregá una fila en la tabla de arriba.
