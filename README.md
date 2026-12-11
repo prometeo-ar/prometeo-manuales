@@ -35,6 +35,7 @@ Instructivos para usar el sistema.
 | [Cómo crear un producto](productos/crear-producto.pdf) | Dar de alta un producto: nombre, precio, costo, categoría, código de barras y foto |
 | [Control de vencimientos](stock/vencimientos.pdf) | Cargar la fecha de vencimiento al comprar y revisar la góndola |
 | [Traslados entre sucursales](stock/traslados.pdf) | Mandar mercadería a otra sucursal y recibirla, con o sin diferencias |
+| [Cómo cargar una compra e ingresar la mercadería](stock/cargar-compra.pdf) | Cuando llega mercadería del proveedor: cargar la compra y sumar el stock |
 | [Cómo usar el Escáner](stock/escaner.pdf) | Desde el celular: ver precio y stock escaneando, corregir stock, sacar foto o crear el producto |
 
 ---
