@@ -38,6 +38,12 @@ Instructivos para usar el sistema.
 | [Cómo cargar una compra e ingresar la mercadería](stock/cargar-compra.pdf) | Cuando llega mercadería del proveedor: cargar la compra y sumar el stock |
 | [Cómo usar el Escáner](stock/escaner.pdf) | Desde el celular: ver precio y stock escaneando, corregir stock, sacar foto o crear el producto |
 
+## Cuenta corriente
+
+| Manual | Para qué sirve |
+|---|---|
+| [Cuenta corriente de clientes](cuenta-corriente/retiros-y-pagos.pdf) | Entregar mercadería a cuenta en cuotas con recargo, imprimir el comprobante y cobrar las cuotas |
+
 ---
 
 **Agregar un manual:**
