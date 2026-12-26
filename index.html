@@ -58,11 +58,11 @@
 
   /* Tarjetas */
   .grilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
-  a.manual {
-    display: flex; flex-direction: column; background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 14px;
+  .manual {
+    position: relative; display: flex; flex-direction: column; background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 14px;
     overflow: hidden; text-decoration: none; color: inherit; box-shadow: var(--sombra); transition: transform .15s, box-shadow .15s, border-color .15s;
   }
-  a.manual:hover, a.manual:focus-visible { transform: translateY(-2px); border-color: var(--naranja); box-shadow: 0 10px 26px rgba(247,103,7,.18); outline: none; }
+  .manual:hover, .manual:focus-within, a.manual:focus-visible { transform: translateY(-2px); border-color: var(--naranja); box-shadow: 0 10px 26px rgba(247,103,7,.18); outline: none; }
   .portada { height: 150px; background: linear-gradient(135deg, #fff4ea, #e8f7fa); overflow: hidden; position: relative; border-bottom: 1px solid var(--borde); }
   .portada img { width: 100%; display: block; object-fit: cover; object-position: top; }
   .portada .sin { position: absolute; inset: 0; display: grid; place-items: center; color: var(--naranja); font-weight: 800; font-size: 1.4rem; letter-spacing: .08em; }
@@ -71,6 +71,13 @@
   .desc { color: var(--suave); font-size: .92rem; line-height: 1.4; flex: 1; }
   .abrir { margin-top: 10px; display: inline-flex; align-items: center; gap: 6px; color: var(--naranja-osc); font-weight: 650; font-size: .9rem; }
   @media (prefers-color-scheme: dark) { .abrir { color: #ff9a4d; } .portada { background: linear-gradient(135deg, #2a2230, #1a3040); } }
+
+  /* Manual con video: el PDF ocupa toda la tarjeta y el video tiene su propio enlace encima */
+  .acciones { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+  .acciones .abrir { margin-top: 0; text-decoration: none; }
+  .acciones .abrir::after { content: ""; position: absolute; inset: 0; }
+  .ver-video { position: relative; z-index: 1; background: var(--naranja-osc); color: #fff; text-decoration: none; font-weight: 650; font-size: .9rem; padding: 7px 12px; border-radius: 999px; }
+  .ver-video:hover, .ver-video:focus-visible { background: var(--navy); }
 
   #vacio { display: none; text-align: center; color: var(--suave); margin: 40px 0; }
   footer { text-align: center; color: var(--suave); font-size: .85rem; padding: 0 16px 28px; }
@@ -86,7 +93,7 @@
       <h1>Manuales e instructivos</h1>
     </div>
   </div>
-  <p class="bajada">Guías paso a paso para la caja y el sistema. Tocá un manual para abrirlo.</p>
+  <p class="bajada">Guías paso a paso para la caja y el sistema. Tocá un manual para abrirlo; algunos también tienen video.</p>
 </header>
 
 <main>
@@ -104,6 +111,7 @@
 <script>
   // Para agregar un manual: subí el PDF a la carpeta del área y agregá una línea acá.
   // "portada" es opcional: una imagen de la primera página (si no está, se muestra "PDF").
+  // "video" también es opcional: un MP4 en la misma carpeta; "duracion" se muestra en el botón.
   const MANUALES = [
     {
       area: "Punto de venta (caja)",
@@ -167,6 +175,8 @@
       desc: "Cargar un combo u oferta: productos, precio, sucursales y fechas.",
       pdf: "promociones/crear-promocion.pdf",
       portada: "promociones/crear-promocion.png",
+      video: "promociones/crear-promocion.mp4",
+      duracion: "1:22",
     },
     {
       area: "Inventario",
@@ -220,12 +230,16 @@
 
   const normalizar = (t) => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 
-  function crearTarjeta(m) {
-    const a = document.createElement("a");
-    a.className = "manual";
-    a.href = m.pdf;
+  function abrirAparte(a, url) {
+    a.href = url;
     a.target = "_blank";
     a.rel = "noopener";
+  }
+
+  function crearTarjeta(m) {
+    const a = document.createElement(m.video ? "div" : "a");
+    a.className = "manual";
+    if (!m.video) abrirAparte(a, m.pdf);
     const portada = document.createElement("div");
     portada.className = "portada";
     if (m.portada) {
@@ -240,6 +254,16 @@
     cuerpo.innerHTML = '<div class="titulo"></div><div class="desc"></div><span class="abrir">Abrir manual →</span>';
     cuerpo.querySelector(".titulo").textContent = m.titulo;
     cuerpo.querySelector(".desc").textContent = m.desc;
+    if (m.video) {
+      const acciones = document.createElement("div");
+      acciones.className = "acciones";
+      acciones.innerHTML = '<a class="abrir">Abrir manual →</a><a class="ver-video"></a>';
+      abrirAparte(acciones.querySelector(".abrir"), m.pdf);
+      const video = acciones.querySelector(".ver-video");
+      abrirAparte(video, m.video);
+      video.textContent = "▶ Ver video" + (m.duracion ? " · " + m.duracion : "");
+      cuerpo.querySelector(".abrir").replaceWith(acciones);
+    }
     a.append(portada, cuerpo);
     return a;
   }
@@ -248,7 +272,7 @@
     const texto = normalizar(buscar.value.trim());
     const visibles = MANUALES.filter((m) =>
       (!areaActiva || m.area === areaActiva) &&
-      normalizar(m.titulo + " " + m.desc + " " + m.area).includes(texto)
+      normalizar(m.titulo + " " + m.desc + " " + m.area + (m.video ? " video" : "")).includes(texto)
     );
     lista.innerHTML = "";
     for (const area of [...new Set(visibles.map((m) => m.area))]) {
