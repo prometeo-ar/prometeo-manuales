@@ -8,19 +8,19 @@ Instructivos para usar el sistema.
 
 | Manual | Para qué sirve |
 |---|---|
-| [Cómo abrir la caja](pos/abrir-caja.pdf) | Empezar el turno: contar el efectivo inicial y abrir la caja |
-| [Cómo vender en la caja](pos/vender.pdf) | Cargar productos, cobrar y dar el vuelto |
-| [Cómo ingresar o retirar efectivo](pos/ingresar-retirar-efectivo.pdf) | Registrar plata que entra o sale del cajón sin ser una venta |
-| [Cómo cerrar la caja](pos/cerrar-caja.pdf) | Contar el efectivo, sacar el reporte de la sesión y cerrar el turno |
-| [Cómo hacer un reembolso](pos/reembolso.pdf) | Devolverle el dinero a un cliente (nota de crédito) desde la venta original |
-| [Promociones en la caja](promociones/promociones-en-caja.pdf) | Cómo se aplican solas las promociones al cobrar |
+| [Cómo abrir la caja](pos/abrir-caja.pdf) · [▶ video](pos/abrir-caja.mp4) | Empezar el turno: contar el efectivo inicial y abrir la caja |
+| [Cómo vender en la caja](pos/vender.pdf) · [▶ video](pos/vender.mp4) | Cargar productos, cobrar y dar el vuelto |
+| [Cómo ingresar o retirar efectivo](pos/ingresar-retirar-efectivo.pdf) · [▶ video](pos/ingresar-retirar-efectivo.mp4) | Registrar plata que entra o sale del cajón sin ser una venta |
+| [Cómo cerrar la caja](pos/cerrar-caja.pdf) · [▶ video](pos/cerrar-caja.mp4) | Contar el efectivo, sacar el reporte de la sesión y cerrar el turno |
+| [Cómo hacer un reembolso](pos/reembolso.pdf) · [▶ video](pos/reembolso.mp4) | Devolverle el dinero a un cliente (nota de crédito) desde la venta original |
+| [Promociones en la caja](promociones/promociones-en-caja.pdf) · [▶ video](promociones/promociones-en-caja.mp4) | Cómo se aplican solas las promociones al cobrar |
 
 ## Facturación
 
 | Manual | Para qué sirve |
 |---|---|
-| [Cómo facturar desde la caja](facturacion/facturar.pdf) | Datos del cliente para factura A o B, y facturar una venta ya cobrada |
-| [Cómo hacer una nota de crédito](facturacion/nota-de-credito.pdf) | Anular una factura mal hecha desde Facturación |
+| [Cómo facturar desde la caja](facturacion/facturar.pdf) · [▶ video](facturacion/facturar.mp4) | Datos del cliente para factura A o B, y facturar una venta ya cobrada |
+| [Cómo hacer una nota de crédito](facturacion/nota-de-credito.pdf) · [▶ video](facturacion/nota-de-credito.mp4) | Anular una factura mal hecha desde Facturación |
 
 ## Promociones
 
@@ -32,17 +32,17 @@ Instructivos para usar el sistema.
 
 | Manual | Para qué sirve |
 |---|---|
-| [Cómo crear un producto](productos/crear-producto.pdf) | Dar de alta un producto: nombre, precio, costo, categoría, código de barras y foto |
-| [Control de vencimientos](stock/vencimientos.pdf) | Cargar la fecha de vencimiento al comprar y revisar la góndola |
-| [Traslados entre sucursales](stock/traslados.pdf) | Mandar mercadería a otra sucursal y recibirla, con o sin diferencias |
-| [Cómo cargar una compra e ingresar la mercadería](stock/cargar-compra.pdf) | Cuando llega mercadería del proveedor: cargar la compra y sumar el stock |
-| [Cómo usar el Escáner](stock/escaner.pdf) | Desde el celular: ver precio y stock escaneando, corregir stock, sacar foto o crear el producto |
+| [Cómo crear un producto](productos/crear-producto.pdf) · [▶ video](productos/crear-producto.mp4) | Dar de alta un producto: nombre, precio, costo, categoría, código de barras y foto |
+| [Control de vencimientos](stock/vencimientos.pdf) · [▶ video](stock/vencimientos.mp4) | Cargar la fecha de vencimiento al comprar y revisar la góndola |
+| [Traslados entre sucursales](stock/traslados.pdf) · [▶ video](stock/traslados.mp4) | Mandar mercadería a otra sucursal y recibirla, con o sin diferencias |
+| [Cómo cargar una compra e ingresar la mercadería](stock/cargar-compra.pdf) · [▶ video](stock/cargar-compra.mp4) | Cuando llega mercadería del proveedor: cargar la compra y sumar el stock |
+| [Cómo usar el Escáner](stock/escaner.pdf) · [▶ video](stock/escaner.mp4) | Desde el celular: ver precio y stock escaneando, corregir stock, sacar foto o crear el producto |
 
 ## Cuenta corriente
 
 | Manual | Para qué sirve |
 |---|---|
-| [Cuenta corriente de clientes](cuenta-corriente/retiros-y-pagos.pdf) | Entregar mercadería a cuenta en cuotas con recargo, imprimir el comprobante y cobrar las cuotas |
+| [Cuenta corriente de clientes](cuenta-corriente/retiros-y-pagos.pdf) · [▶ video](cuenta-corriente/retiros-y-pagos.mp4) | Entregar mercadería a cuenta en cuotas con recargo, imprimir el comprobante y cobrar las cuotas |
 
 ---
 
