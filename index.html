@@ -79,6 +79,9 @@
   .ver-video { position: relative; z-index: 1; background: var(--naranja-osc); color: #fff; text-decoration: none; font-weight: 650; font-size: .9rem; padding: 7px 12px; border-radius: 999px; }
   .ver-video:hover, .ver-video:focus-visible { background: var(--navy); }
 
+  .compartir { position: relative; z-index: 1; flex-basis: 100%; padding: 6px 0; color: var(--suave); font-size: .88rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  .compartir:hover, .compartir:focus-visible { color: var(--texto); }
+
   #vacio { display: none; text-align: center; color: var(--suave); margin: 40px 0; }
   footer { text-align: center; color: var(--suave); font-size: .85rem; padding: 0 16px 28px; }
   footer img { width: 18px; vertical-align: -4px; margin-right: 4px; }
@@ -112,6 +115,7 @@
   // Para agregar un manual: subí el PDF a la carpeta del área y agregá una línea acá.
   // "portada" es opcional: una imagen de la primera página (si no está, se muestra "PDF").
   // "video" también es opcional: un MP4 en la misma carpeta; "duracion" se muestra en el botón.
+  // "vertical" es el mismo video para celular (1080x1920): se abre solo cuando se entra desde un teléfono.
   const MANUALES = [
     {
       area: "Punto de venta (caja)",
@@ -120,6 +124,7 @@
       pdf: "pos/abrir-caja.pdf",
       portada: "pos/abrir-caja.png",
       video: "pos/abrir-caja.mp4?v=1",
+      vertical: "pos/abrir-caja-vertical.mp4?v=1",
       duracion: "0:51",
     },
     {
@@ -129,6 +134,7 @@
       pdf: "pos/vender.pdf",
       portada: "pos/vender.png",
       video: "pos/vender.mp4?v=1",
+      vertical: "pos/vender-vertical.mp4?v=1",
       duracion: "1:19",
     },
     {
@@ -138,6 +144,7 @@
       pdf: "pos/ingresar-retirar-efectivo.pdf",
       portada: "pos/ingresar-retirar-efectivo.png",
       video: "pos/ingresar-retirar-efectivo.mp4?v=1",
+      vertical: "pos/ingresar-retirar-efectivo-vertical.mp4?v=1",
       duracion: "0:50",
     },
     {
@@ -147,6 +154,7 @@
       pdf: "pos/cerrar-caja.pdf",
       portada: "pos/cerrar-caja.png",
       video: "pos/cerrar-caja.mp4?v=1",
+      vertical: "pos/cerrar-caja-vertical.mp4?v=1",
       duracion: "1:03",
     },
     {
@@ -156,6 +164,7 @@
       pdf: "pos/reembolso.pdf",
       portada: "pos/reembolso.png",
       video: "pos/reembolso.mp4?v=1",
+      vertical: "pos/reembolso-vertical.mp4?v=1",
       duracion: "0:55",
     },
     {
@@ -165,6 +174,7 @@
       pdf: "promociones/promociones-en-caja.pdf",
       portada: "promociones/promociones-en-caja.png",
       video: "promociones/promociones-en-caja.mp4?v=1",
+      vertical: "promociones/promociones-en-caja-vertical.mp4?v=1",
       duracion: "0:58",
     },
     {
@@ -174,6 +184,7 @@
       pdf: "facturacion/facturar.pdf",
       portada: "facturacion/facturar.png",
       video: "facturacion/facturar.mp4?v=1",
+      vertical: "facturacion/facturar-vertical.mp4?v=1",
       duracion: "1:24",
     },
     {
@@ -183,6 +194,7 @@
       pdf: "facturacion/nota-de-credito.pdf",
       portada: "facturacion/nota-de-credito.png",
       video: "facturacion/nota-de-credito.mp4?v=1",
+      vertical: "facturacion/nota-de-credito-vertical.mp4?v=1",
       duracion: "0:58",
     },
     {
@@ -192,6 +204,7 @@
       pdf: "promociones/crear-promocion.pdf",
       portada: "promociones/crear-promocion.png",
       video: "promociones/crear-promocion.mp4?v=1",
+      vertical: "promociones/crear-promocion-vertical.mp4?v=1",
       duracion: "1:22",
     },
     {
@@ -201,6 +214,7 @@
       pdf: "promociones/promociones-en-grupo.pdf",
       portada: "promociones/promociones-en-grupo.png",
       video: "promociones/promociones-en-grupo.mp4?v=1",
+      vertical: "promociones/promociones-en-grupo-vertical.mp4?v=1",
       duracion: "1:59",
     },
     {
@@ -210,6 +224,7 @@
       pdf: "productos/crear-producto.pdf",
       portada: "productos/crear-producto.png",
       video: "productos/crear-producto.mp4?v=1",
+      vertical: "productos/crear-producto-vertical.mp4?v=1",
       duracion: "1:05",
     },
     {
@@ -219,6 +234,7 @@
       pdf: "stock/vencimientos.pdf",
       portada: "stock/vencimientos.png",
       video: "stock/vencimientos.mp4?v=1",
+      vertical: "stock/vencimientos-vertical.mp4?v=1",
       duracion: "1:14",
     },
     {
@@ -228,6 +244,7 @@
       pdf: "stock/traslados.pdf",
       portada: "stock/traslados.png",
       video: "stock/traslados.mp4?v=1",
+      vertical: "stock/traslados-vertical.mp4?v=1",
       duracion: "1:41",
     },
     {
@@ -237,6 +254,7 @@
       pdf: "stock/cargar-compra.pdf",
       portada: "stock/cargar-compra.png",
       video: "stock/cargar-compra.mp4?v=1",
+      vertical: "stock/cargar-compra-vertical.mp4?v=1",
       duracion: "1:07",
     },
     {
@@ -246,6 +264,7 @@
       pdf: "stock/escaner.pdf",
       portada: "stock/escaner.png",
       video: "stock/escaner.mp4?v=1",
+      vertical: "stock/escaner-vertical.mp4?v=1",
       duracion: "1:15",
     },
     {
@@ -255,6 +274,7 @@
       pdf: "cuenta-corriente/retiros-y-pagos.pdf",
       portada: "cuenta-corriente/retiros-y-pagos.png",
       video: "cuenta-corriente/retiros-y-pagos.mp4?v=1",
+      vertical: "cuenta-corriente/retiros-y-pagos-vertical.mp4?v=1",
       duracion: "1:36",
     },
     {
@@ -264,6 +284,7 @@
       pdf: "finanzas/gastos.pdf",
       portada: "finanzas/gastos.png",
       video: "finanzas/gastos.mp4?v=1",
+      vertical: "finanzas/gastos-vertical.mp4?v=1",
       duracion: "2:00",
     },
     {
@@ -273,6 +294,7 @@
       pdf: "finanzas/rentabilidad.pdf",
       portada: "finanzas/rentabilidad.png",
       video: "finanzas/rentabilidad.mp4?v=1",
+      vertical: "finanzas/rentabilidad-vertical.mp4?v=1",
       duracion: "1:56",
     },
   ];
@@ -289,6 +311,20 @@
     a.href = url;
     a.target = "_blank";
     a.rel = "noopener";
+  }
+
+  // Teléfono = pantalla táctil con el lado corto chico. Las tablets y computadoras ven el video horizontal.
+  const esTelefono = matchMedia("(pointer: coarse)").matches && Math.min(screen.width, screen.height) < 600;
+  const videoPara = (m) => (esTelefono && m.vertical) || m.video;
+  const claveVideo = (m) => m.pdf.replace(/\.pdf$/, "");
+
+  // Enlace para compartir (?video=finanzas/gastos): abre el video que corresponde al equipo de quien lo recibe.
+  const pedido = MANUALES.find((m) => m.video && claveVideo(m) === new URLSearchParams(location.search).get("video"));
+  if (pedido) location.replace(videoPara(pedido));
+
+  function enlaceWhatsApp(m) {
+    const url = new URL("./?video=" + claveVideo(m), location.href).href;
+    return "https://wa.me/?text=" + encodeURIComponent(m.titulo + "\n" + url);
   }
 
   function crearTarjeta(m) {
@@ -312,10 +348,11 @@
     if (m.video) {
       const acciones = document.createElement("div");
       acciones.className = "acciones";
-      acciones.innerHTML = '<a class="abrir">Abrir manual →</a><a class="ver-video"></a>';
+      acciones.innerHTML = '<a class="abrir">Abrir manual →</a><a class="ver-video"></a><a class="compartir">Compartir por WhatsApp</a>';
       abrirAparte(acciones.querySelector(".abrir"), m.pdf);
       const video = acciones.querySelector(".ver-video");
-      abrirAparte(video, m.video);
+      abrirAparte(video, videoPara(m));
+      abrirAparte(acciones.querySelector(".compartir"), enlaceWhatsApp(m));
       video.textContent = "▶ Ver video" + (m.duracion ? " · " + m.duracion : "");
       cuerpo.querySelector(".abrir").replaceWith(acciones);
     }

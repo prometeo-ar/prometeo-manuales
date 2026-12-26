@@ -58,4 +58,4 @@ Instructivos para usar el sistema.
 1. Subí el PDF a la carpeta del área (`pos/`, `finanzas/`, `stock/`…) con un nombre corto en minúsculas y sin espacios (`cierre-de-caja.pdf`).
 2. Agregá una línea en la lista `MANUALES` de `index.html` (la web). Opcional, portada: `pdftoppm -r 50 -png -f 1 -l 1 -singlefile pos/x.pdf pos/x` y poné `portada: "pos/x.png"`.
 3. Agregá una fila en la tabla de arriba.
-4. Opcional, video: subí el MP4 a la misma carpeta y agregá `video: "area/x.mp4"` y `duracion: "1:22"` a esa línea de `MANUALES`.
+4. Opcional, video: subí el MP4 a la misma carpeta y agregá `video: "area/x.mp4"` y `duracion: "1:22"` a esa línea de `MANUALES`. La versión para celular va al lado como `x-vertical.mp4` y se agrega con `vertical: "area/x-vertical.mp4"`: la web la muestra sola en los teléfonos. Para compartir un video: `https://manuales.prometeo.com.ar/?video=area/x`.
