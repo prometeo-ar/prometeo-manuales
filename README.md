@@ -45,6 +45,13 @@ Instructivos para usar el sistema.
 |---|---|
 | [Cuenta corriente de clientes](cuenta-corriente/retiros-y-pagos.pdf) · [▶ video](cuenta-corriente/retiros-y-pagos.mp4) | Entregar mercadería a cuenta en cuotas con recargo, imprimir el comprobante y cobrar las cuotas |
 
+## Finanzas
+
+| Manual | Para qué sirve |
+|---|---|
+| [Cómo cargar los gastos](finanzas/gastos.pdf) · [▶ video](finanzas/gastos.mp4) | Cargar luz, alquiler o sueldos, revisar los que se repiten cada mes y corregir o anular uno |
+| [Cómo ver la rentabilidad](finanzas/rentabilidad.pdf) · [▶ video](finanzas/rentabilidad.mp4) | Para el dueño: cuánto ganó o perdió el negocio, mes a mes y por sucursal |
+
 ---
 
 **Agregar un manual:**
