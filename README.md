@@ -27,6 +27,7 @@ Instructivos para usar el sistema.
 | Manual | Para qué sirve |
 |---|---|
 | [Cómo crear una promoción](promociones/crear-promocion.pdf) · [▶ video](promociones/crear-promocion.mp4) | Cargar un combo u oferta: productos, precio, sucursales y fechas |
+| [Promociones en grupo](promociones/promociones-en-grupo.pdf) · [▶ video](promociones/promociones-en-grupo.mp4) | Llevá varios productos a elección por un precio fijo |
 
 ## Inventario
 
